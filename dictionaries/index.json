@@ -1,10 +1,10 @@
-[
+﻿[
   {
     "id": "junior",
     "name": "初中词汇",
     "count": 1601,
     "available": true,
-    "path": "/dictionaries/junior.json",
+    "path": "./dictionaries/junior.json",
     "source": "https://github.com/skywind3000/ECDICT"
   },
   {
@@ -12,7 +12,7 @@
     "name": "高中词汇",
     "count": 3674,
     "available": true,
-    "path": "/dictionaries/senior.json",
+    "path": "./dictionaries/senior.json",
     "source": "https://github.com/skywind3000/ECDICT"
   },
   {
@@ -20,7 +20,7 @@
     "name": "大学英语四级",
     "count": 3846,
     "available": true,
-    "path": "/dictionaries/cet4.json",
+    "path": "./dictionaries/cet4.json",
     "source": "https://github.com/skywind3000/ECDICT"
   },
   {
@@ -28,7 +28,7 @@
     "name": "大学英语六级",
     "count": 5406,
     "available": true,
-    "path": "/dictionaries/cet6.json",
+    "path": "./dictionaries/cet6.json",
     "source": "https://github.com/skywind3000/ECDICT"
   },
   {
@@ -36,7 +36,7 @@
     "name": "考研词汇",
     "count": 4801,
     "available": true,
-    "path": "/dictionaries/postgraduate.json",
+    "path": "./dictionaries/postgraduate.json",
     "source": "https://github.com/skywind3000/ECDICT"
   },
   {
@@ -44,7 +44,7 @@
     "name": "雅思 IELTS",
     "count": 5040,
     "available": true,
-    "path": "/dictionaries/ielts.json",
+    "path": "./dictionaries/ielts.json",
     "source": "https://github.com/skywind3000/ECDICT"
   },
   {
@@ -52,7 +52,7 @@
     "name": "托福 TOEFL",
     "count": 6974,
     "available": true,
-    "path": "/dictionaries/toefl.json",
+    "path": "./dictionaries/toefl.json",
     "source": "https://github.com/skywind3000/ECDICT"
   }
 ]
